@@ -57,10 +57,10 @@ export default function Home() {
 
   const share = async () => {
     const url = window.location.origin + window.location.pathname;
-    const text = `나는 이지수의 "${result.nick}" (${result.level}단계)! 너도 해봐`;
+    const text = `이지수의 마음뺏기 결과: "${result.nick}" (${result.level}단계)! 너도 해봐`;
     try {
       if (navigator.share) {
-        await navigator.share({ title: "이지수 애착인형 테스트", text, url });
+        await navigator.share({ title: "이지수의 마음뺏기 테스트", text, url });
       } else {
         await navigator.clipboard.writeText(`${text}\n${url}`);
         showToast("링크가 복사됐어요!");
@@ -100,11 +100,11 @@ export default function Home() {
 function Intro({ onStart }) {
   return (
     <section className="screen intro fade">
-      <span className="chip">이지수 애착인형 테스트</span>
+      <span className="chip">이지수의 마음뺏기 테스트</span>
       <h1 className="intro-title">
         나는 이지수의
         <br />
-        애착인형이 될 수 있을까?
+        마음을 뺏을 수 있을까?
       </h1>
       <p className="intro-desc">
         이지수가 겪는 10가지 상황,
@@ -114,7 +114,7 @@ function Intro({ onStart }) {
       </p>
       <div className="character">
         <span className="glow" style={{ background: "#E6F4FD" }} />
-        <Image src="/images/level2.png" alt="고개를 갸웃하는 이지수" width={260} height={260} priority />
+        <Image src="/images/intro.png" alt="고개를 갸웃하는 이지수" width={260} height={260} priority />
       </div>
       <div className="meta">
         <span>10문항</span>
@@ -184,7 +184,7 @@ function Result({ result, total, onShare, onRetry }) {
   const { level, nick, title, desc, range, glow, accent } = result;
   return (
     <section className="screen result fade">
-      <p className="result-caption">이지수 애착인형 테스트 결과</p>
+      <p className="result-caption">이지수의 마음뺏기 테스트 결과</p>
       <div className="level-row">
         <span className="level-chip">{level}단계</span>
         <span className="hearts-gauge" style={{ color: accent }}>

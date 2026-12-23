@@ -1,11 +1,11 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "이지수 애착인형 테스트",
-  description: "나는 이지수의 애착인형이 될 수 있을까? 10가지 상황으로 알아보는 이지수 호감도 테스트",
+  title: "이지수의 마음뺏기 테스트",
+  description: "나는 이지수의 마음을 뺏을 수 있을까? 10가지 상황으로 알아보는 이지수 연애 테스트",
   openGraph: {
-    title: "이지수 애착인형 테스트",
-    description: "나는 이지수의 애착인형이 될 수 있을까?",
+    title: "이지수의 마음뺏기 테스트",
+    description: "나는 이지수의 마음을 뺏을 수 있을까?",
     images: ["/images/level5.png"],
   },
 };
